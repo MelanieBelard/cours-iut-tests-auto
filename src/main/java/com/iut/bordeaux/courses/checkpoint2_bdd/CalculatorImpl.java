@@ -11,7 +11,7 @@ public class CalculatorImpl implements ICalculator {
     }
 
     @Override
-    public int substract(int a, int b) {
+    public int subtract(int a, int b) {
         return a - b;
     }
 

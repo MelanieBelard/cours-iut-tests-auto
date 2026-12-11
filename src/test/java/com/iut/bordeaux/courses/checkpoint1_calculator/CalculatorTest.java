@@ -24,26 +24,26 @@ class CalculatorTest {
     }
 
     @Test
-    void testSubstractMinus1() {
-        // TODO: Write a test for substract method
+    void testSubtractMinus1() {
+        // TODO: Write a test for subtract method
         ICalculator calc = new CalculatorImpl();
         int result = -1; // replace with actual call
         assertThat(result).isEqualTo(-1);
     }
 
     @Test
-    void testSubstract7() {
-        // TODO: Write a test for substract method
+    void testSubtract7() {
+        // TODO: Write a test for subtract method
         ICalculator calc = new CalculatorImpl();
         int result = 7; // replace with actual call
         assertThat(result).isEqualTo(7);
     }
 
-    // TODO: Write a test for multiplty method, result must be equal to 6
+    // TODO: Write a test for multiply method, result must be equal to 6
 
-    // TODO: Write a test for multiplty method, result must be equal to 12
+    // TODO: Write a test for multiply method, result must be equal to 12
 
-    // TODO: Write a test for divide method, result me be equal to 6
+    // TODO: Write a test for divide method, result must be equal to 6
 
-    // TODO: Write a test for divide method, result me be equal to 3
+    // TODO: Write a test for divide method, result must be equal to 3
 }

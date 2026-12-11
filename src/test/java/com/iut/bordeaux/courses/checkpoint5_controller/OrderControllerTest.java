@@ -36,9 +36,9 @@ class OrderControllerTest {
     void givenValidOrder_whenCreateOrder_ThenReturnsOrderCreated() throws Exception {
         // GIVEN
         OrderRequestDTO request = new OrderRequestDTO("Laptop", 2);
-        Order expctedOrder = new Order(1L, request.product(), request.quantity());
+        Order expectedOrder = new Order(1L, request.product(), request.quantity());
 
-        when(orderService.createOrder(request.product(), request.quantity())).thenReturn(expctedOrder);
+        when(orderService.createOrder(request.product(), request.quantity())).thenReturn(expectedOrder);
 
         // WHEN
         ResultActions apiResult = mockMvc.perform(post("/orders")
@@ -47,9 +47,9 @@ class OrderControllerTest {
 
         // THEN
         apiResult.andExpect(status().isOk())
-                .andExpect(jsonPath("$.id").value(expctedOrder.getId()))
-                .andExpect(jsonPath("$.product").value(expctedOrder.getProduct()))
-                .andExpect(jsonPath("$.quantity").value(expctedOrder.getQuantity()));
+                .andExpect(jsonPath("$.id").value(expectedOrder.getId()))
+                .andExpect(jsonPath("$.product").value(expectedOrder.getProduct()))
+                .andExpect(jsonPath("$.quantity").value(expectedOrder.getQuantity()));
         verify(orderService).createOrder(request.product(), request.quantity());
     }
     // TODO: implement a test case for "getAllOrders"

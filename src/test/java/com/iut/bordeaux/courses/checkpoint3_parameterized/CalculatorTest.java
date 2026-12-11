@@ -50,35 +50,35 @@ class CalculatorTest {
     }
 
     @Test
-    void given2And3_whenSubstract_thenReturnMinus1() {
+    void given2And3_whenSubtract_thenReturnMinus1() {
         // GIVEN
         int a = 2;
         int b = 3;
         int expectedResult = -1;
 
         // WHEN
-        int result = calc.substract(a, b);
+        int result = calc.subtract(a, b);
 
         // THEN
         assertThat(result).isEqualTo(expectedResult);
     }
 
     @Test
-    void given7And0_whenSubstract_thenReturn7() {
+    void given7And0_whenSubtract_thenReturn7() {
         // GIVEN
         int a = 7;
         int b = 0;
         int expectedResult = 7;
 
         // WHEN
-        int result = calc.substract(a, b);
+        int result = calc.subtract(a, b);
 
         // THEN
         assertThat(result).isEqualTo(expectedResult);
     }
 
     @Test
-    void given2And3_whenMultiplty_thenReturn6() {
+    void given2And3_whenMultiply_thenReturn6() {
         // GIVEN
         int a = 2;
         int b = 3;
@@ -92,7 +92,7 @@ class CalculatorTest {
     }
 
     @Test
-    void given2And6_whenMultiplty_thenReturn12() {
+    void given2And6_whenMultiply_thenReturn12() {
         // GIVEN
         int a = 2;
         int b = 6;
