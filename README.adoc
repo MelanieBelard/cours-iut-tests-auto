@@ -86,7 +86,7 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 `[ Transport Layer ] -> [ Domain Layer ] -> [ Infra Layer ]`
 
-### Layer Responsabilities
+### Layer Responsibilities
 
 #### Transport Layer (`transport/`)
 
@@ -112,7 +112,7 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 ### Domain Layer (`domain/`)
 
-* Contains business logic & domain objets
+* Contains business logic & domain objects
 
 * Orchestrates repository calls
 

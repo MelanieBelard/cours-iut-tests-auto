@@ -36,7 +36,7 @@ class CalculatorTest {
     }
 
     // Ideal when args and output can be complex
-    static Stream<Arguments> substractionArgumentsProvider() {
+    static Stream<Arguments> subtractionArgumentsProvider() {
         return Stream.of(
                 Arguments.of(2, 3, -1),
                 Arguments.of(7, 0, 7),
@@ -44,12 +44,12 @@ class CalculatorTest {
     }
 
     @ParameterizedTest
-    @MethodSource("substractionArgumentsProvider")
-    void givenNumbers_whenSubstraction_thenReturnsExpected(int a, int b, int expectedResult) {
+    @MethodSource("subtractionArgumentsProvider")
+    void givenNumbers_whenSubtraction_thenReturnsExpected(int a, int b, int expectedResult) {
         // GIVEN -- Params
 
         // WHEN
-        int result = calc.substract(a, b);
+        int result = calc.subtract(a, b);
 
         // THEN
         assertThat(result).isEqualTo(expectedResult);
@@ -58,7 +58,7 @@ class CalculatorTest {
     // CsvFileSource exists if you want to use an external file
     @ParameterizedTest
     @CsvFileSource(resources = "/multiply_data.csv", numLinesToSkip = 1)
-    void givenNumbers_whenMultipltying_thenReturnsExpected(int a, int b, int expectedResult) {
+    void givenNumbers_whenMultiplying_thenReturnsExpected(int a, int b, int expectedResult) {
         // GIVEN -- Csv File
 
         // WHEN

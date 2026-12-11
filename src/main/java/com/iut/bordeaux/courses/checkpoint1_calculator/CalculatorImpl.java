@@ -11,8 +11,8 @@ public class CalculatorImpl implements ICalculator {
     }
 
     @Override
-    public int substract(int a, int b) {
-        // TODO: Implement substract method 
+    public int subtract(int a, int b) {
+        // TODO: Implement subtract method
         return 0;
     }
 

@@ -27,28 +27,28 @@ class CalculatorTest {
     }
 
     @Test
-    void testSubstractMinus1() {
+    void testSubtractMinus1() {
         ICalculator calc = new CalculatorImpl();
-        int result = calc.substract(2, 3);
+        int result = calc.subtract(2, 3);
         assertThat(result).isEqualTo(-1);
     }
 
     @Test
-    void testSubstract7() {
+    void testSubtract7() {
         ICalculator calc = new CalculatorImpl();
-        int result = calc.substract(7, 0);
+        int result = calc.subtract(7, 0);
         assertThat(result).isEqualTo(7);
     }
 
     @Test
-    void testMultiplty6() {
+    void testMultiply6() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.multiply(2, 3);
         assertThat(result).isEqualTo(6);
     }
 
     @Test
-    void testMultiplty12() {
+    void testMultiply12() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.multiply(2, 6);
         assertThat(result).isEqualTo(12);
