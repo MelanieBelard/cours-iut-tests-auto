@@ -1,6 +1,5 @@
 package com.iut.bordeaux.courses.checkpoint5_controller;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
 import com.iut.bordeaux.courses.checkpoint5_controller.domain.Order;
 import com.iut.bordeaux.courses.checkpoint5_controller.domain.OrderService;
 import com.iut.bordeaux.courses.checkpoint5_controller.transport.OrderController;
@@ -8,13 +7,13 @@ import com.iut.bordeaux.courses.checkpoint5_controller.transport.OrderRequestDTO
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
+import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultActions;
 
-import java.util.List;
+import tools.jackson.databind.ObjectMapper;
 
 import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;

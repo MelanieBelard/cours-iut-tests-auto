@@ -1,6 +1,6 @@
 {
     "name": "Spring Boot Testing Lecture",
-    "image": "mcr.microsoft.com/devcontainers/java:1-17-bullseye",
+    "image": "mcr.microsoft.com/devcontainers/java:1-21-bookworm",
     "postCreateCommand": "chmod +x mvnw && ./mvnw -q clean compile",
     "customizations": {
       "codespaces": {
