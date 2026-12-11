@@ -52,6 +52,25 @@ class OrderControllerTest {
                 .andExpect(jsonPath("$.quantity").value(expectedOrder.getQuantity()));
         verify(orderService).createOrder(request.product(), request.quantity());
     }
+
+    @Test
+    void givenInvalidOrder_whenCreateOrder_thenReturnsBadRequestWithMessage() throws Exception {
+        // GIVEN
+        OrderRequestDTO request = new OrderRequestDTO("Laptop", 0);
+
+        when(orderService.createOrder(request.product(), request.quantity()))
+                .thenThrow(new IllegalArgumentException("Quantity must be positive"));
+
+        // WHEN
+        ResultActions apiResult = mockMvc.perform(post("/orders")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(objectMapper.writeValueAsString(request)));
+
+        // THEN
+        apiResult.andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.detail").value("Quantity must be positive"));
+    }
+
     // TODO: implement a test case for "getAllOrders"
 
     // TODO: implement two test cases for "cancelOrder"

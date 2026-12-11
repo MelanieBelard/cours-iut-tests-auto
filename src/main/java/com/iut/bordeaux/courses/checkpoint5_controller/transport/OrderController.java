@@ -1,5 +1,7 @@
 package com.iut.bordeaux.courses.checkpoint5_controller.transport;
 
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ProblemDetail;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -21,12 +23,13 @@ public class OrderController {
     // Create order
     @PostMapping
     public ResponseEntity<Order> createOrder(@RequestBody OrderRequestDTO request) {
-        try {
-            Order order = service.createOrder(request.product(), request.quantity());
-            return ResponseEntity.ok(order);
-        } catch (IllegalArgumentException | IllegalStateException e) {
-            return ResponseEntity.badRequest().build();
-        }
+        Order order = service.createOrder(request.product(), request.quantity());
+        return ResponseEntity.ok(order);
+    }
+
+    @ExceptionHandler({ IllegalArgumentException.class, IllegalStateException.class })
+    public ProblemDetail handleInvalidOrder(RuntimeException e) {
+        return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, e.getMessage());
     }
 
     // List all orders
