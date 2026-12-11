@@ -15,7 +15,7 @@ import com.iut.bordeaux.courses.common.ICalculator;
 
 class CalculatorTest {
 
-    ICalculator calc = new CalculatorImpl();
+    private final ICalculator calc = new CalculatorImpl();
 
     // TODO:
     // - refactor test cases using Parameterized tests

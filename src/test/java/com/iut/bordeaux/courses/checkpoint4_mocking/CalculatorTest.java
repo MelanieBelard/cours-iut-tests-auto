@@ -16,7 +16,7 @@ import com.iut.bordeaux.courses.common.ICalculator;
 
 class CalculatorTest {
 
-    ICalculator calc = new CalculatorImpl();
+    private final ICalculator calc = new CalculatorImpl();
 
     // Ideal when we can stick to regular types (string, int)
     @ParameterizedTest
