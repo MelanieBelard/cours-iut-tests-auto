@@ -130,13 +130,17 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 * Data access layer
 
-* Interfaces extending `JpaRepository` or similar
+* `JpaRepository` interface (`OrderJpaRepository`) and JPA entity (`OrderEntity`)
+
+* Repository implementation (`OrderRepositoryImpl`) that maps entities to domain objects and implements the domain-facing `OrderRepository` interface
 
 * Query definitions
 
 *Annotations Used:*
 
 * `@Repository`
+
+* `@Entity`
 
 ## 🧪 Testing Strategy in This Course
 
