@@ -62,4 +62,32 @@ public class OrderServiceTest {
         // THEN
         assertThat(true).isTrue();
     }
+
+    // TODO: implement tests for null/blank inputs using assertThrows
+    // - when quantity is null
+    // - when product is blank
+    // - when product is null
+    @Test
+    void givenNullQuantity_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+
+        // WHEN + THEN
+        assertThat(true).isTrue();
+    }
+
+    @Test
+    void givenBlankProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+
+        // WHEN + THEN
+        assertThat(true).isTrue();
+    }
+
+    @Test
+    void givenNullProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+
+        // WHEN + THEN
+        assertThat(true).isTrue();
+    }
 }

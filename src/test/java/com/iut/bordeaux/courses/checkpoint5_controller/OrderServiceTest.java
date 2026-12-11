@@ -55,6 +55,36 @@ public class OrderServiceTest {
     }
 
     @Test
+    void givenNullQuantity_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+        String product = "Mouse";
+        Integer quantity = null;
+
+        // WHEN + THEN
+        assertThrows(IllegalArgumentException.class, () -> service.createOrder(product, quantity));
+    }
+
+    @Test
+    void givenBlankProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+        String product = " ";
+        int quantity = 1;
+
+        // WHEN + THEN
+        assertThrows(IllegalArgumentException.class, () -> service.createOrder(product, quantity));
+    }
+
+    @Test
+    void givenNullProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
+        // GIVEN
+        String product = null;
+        int quantity = 1;
+
+        // WHEN + THEN
+        assertThrows(IllegalArgumentException.class, () -> service.createOrder(product, quantity));
+    }
+
+    @Test
     void givenInvalidProduct_whenCreateOrder_thenThrowsIllegalStateException() {
         // GIVEN
         String product = "unknownProduct";
