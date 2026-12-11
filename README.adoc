@@ -35,7 +35,7 @@ To close it:
 
 . Click *Code → Download ZIP* or *Fork* the project then *Code → Clone*
 . Make sure you have:
-.. Java 17 installed
+.. Java 21 installed
 .. No Maven installation required (the project includes `./mvnw` wrapper)
 . Run the tests:
 +
@@ -162,9 +162,9 @@ During this lecture, you will practice:
 
 ## ⚙️ Technical Stack
 
-* Java 17
+* Java 21
 
-* Spring Boot 3.5.x
+* Spring Boot 4.2.x
 
 * Maven Wrapper `./mvnw`
 
