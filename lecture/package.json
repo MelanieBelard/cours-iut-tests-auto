@@ -1,0 +1,14 @@
+{
+  "name": "cours-iut-tests-auto",
+  "version": "1.0.0-SNAPSHOT",
+  "author": "Mélanie BÉLARD",
+  "scripts": {
+    "start": "npx slidev",
+    "build": "npx slidev build",
+    "export": "npx playwright install && npx slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.19.1",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}
