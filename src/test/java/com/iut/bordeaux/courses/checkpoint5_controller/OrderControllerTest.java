@@ -5,6 +5,7 @@ import com.iut.bordeaux.courses.checkpoint5_controller.domain.OrderService;
 import com.iut.bordeaux.courses.checkpoint5_controller.transport.OrderController;
 import com.iut.bordeaux.courses.checkpoint5_controller.transport.OrderRequestDTO;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
@@ -32,7 +33,7 @@ class OrderControllerTest {
     private OrderService orderService;
 
     @Test
-    @SuppressWarnings("null")
+    @Disabled("Next: remove this line when you reach this test")
     void givenValidOrder_whenCreateOrder_ThenReturnsOrderCreated() throws Exception {
         // GIVEN
         OrderRequestDTO request = new OrderRequestDTO("Laptop", 2);
@@ -54,6 +55,7 @@ class OrderControllerTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenInvalidOrder_whenCreateOrder_thenReturnsBadRequestWithMessage() throws Exception {
         // GIVEN
         OrderRequestDTO request = new OrderRequestDTO("Laptop", 0);

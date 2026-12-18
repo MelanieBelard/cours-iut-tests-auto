@@ -1,6 +1,8 @@
 package com.iut.bordeaux.courses.checkpoint2_bdd;
 
 import static org.assertj.core.api.Assertions.assertThat;
+
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import com.iut.bordeaux.courses.common.ICalculator;
@@ -13,6 +15,7 @@ class CalculatorTest {
     //  - rename test cases to match best practice
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testSum5() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.sum(2, 3);
@@ -20,6 +23,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testSum8() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.sum(5, 3);
@@ -27,6 +31,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testSubtractMinus1() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.subtract(2, 3);
@@ -34,6 +39,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testSubtract7() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.subtract(7, 0);
@@ -41,6 +47,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testMultiply6() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.multiply(2, 3);
@@ -48,6 +55,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testMultiply12() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.multiply(2, 6);
@@ -55,6 +63,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testDivide6() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.divide(12, 2);
@@ -62,6 +71,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void testDivide3() {
         ICalculator calc = new CalculatorImpl();
         int result = calc.divide(6, 2);

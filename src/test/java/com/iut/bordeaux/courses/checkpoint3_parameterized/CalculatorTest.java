@@ -3,6 +3,7 @@ package com.iut.bordeaux.courses.checkpoint3_parameterized;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import org.junit.jupiter.params.ParameterizedTest;
@@ -22,6 +23,7 @@ class CalculatorTest {
     // - find and test an "edge case"
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given2And3_whenSum_thenReturn5() {
         // GIVEN
         int a = 2;
@@ -36,6 +38,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given5And3_whenSum_thenReturn8() {
         // GIVEN
         int a = 5;
@@ -50,6 +53,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given2And3_whenSubtract_thenReturnMinus1() {
         // GIVEN
         int a = 2;
@@ -64,6 +68,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given7And0_whenSubtract_thenReturn7() {
         // GIVEN
         int a = 7;
@@ -78,6 +83,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given2And3_whenMultiply_thenReturn6() {
         // GIVEN
         int a = 2;
@@ -92,6 +98,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given2And6_whenMultiply_thenReturn12() {
         // GIVEN
         int a = 2;
@@ -106,6 +113,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given12And2_whenDivide_thenReturn6() {
         // GIVEN
         int a = 12;
@@ -120,6 +128,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void given6And2_whenDivide_thenReturn3() {
         // GIVEN
         int a = 6;
