@@ -16,6 +16,7 @@ import org.springframework.test.web.servlet.ResultActions;
 
 import tools.jackson.databind.ObjectMapper;
 
+import static org.junit.jupiter.api.Assertions.fail;
 import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
@@ -34,7 +35,7 @@ class OrderControllerTest {
 
     @Test
     @Disabled("Next: remove this line when you reach this test")
-    void givenValidOrder_whenCreateOrder_ThenReturnsOrderCreated() throws Exception {
+    void givenValidOrder_whenCreateOrder_thenReturnsOrderCreated() throws Exception {
         // GIVEN
         OrderRequestDTO request = new OrderRequestDTO("Laptop", 2);
         Order expectedOrder = new Order(1L, request.product(), request.quantity());
@@ -73,9 +74,33 @@ class OrderControllerTest {
                 .andExpect(jsonPath("$.detail").value("Quantity must be positive"));
     }
 
-    // TODO: implement a test case for "getAllOrders"
+    // Each test below fails on purpose: replace fail(...) with a real test.
 
-    // TODO: implement two test cases for "cancelOrder"
-    // - cancel existing order
-    // - cancel non existing order
+    @Test
+    @Disabled("Next: remove this line when you reach this test")
+    void givenExistingOrders_whenGetAllOrders_thenReturnsOrders() throws Exception {
+        // Hint: stub orderService.getAllOrders(), perform a GET on /orders, check status and the JSON array
+        fail("TODO");
+    }
+
+    @Test
+    @Disabled("Next: remove this line when you reach this test")
+    void givenExistingOrder_whenCancelOrder_thenReturnsOk() throws Exception {
+        // Hint: stub orderService.cancelOrder(...) to return true, perform a DELETE on /orders/{product}
+        fail("TODO");
+    }
+
+    @Test
+    @Disabled("Next: remove this line when you reach this test")
+    void givenUnknownOrder_whenCancelOrder_thenReturnsNotFound() throws Exception {
+        // Hint: stub orderService.cancelOrder(...) to return false, expect a 404
+        fail("TODO");
+    }
+
+    @Test
+    @Disabled("Next: remove this line when you reach this test")
+    void givenAlreadyOrderedProduct_whenCreateOrder_thenReturnsConflictWithMessage() throws Exception {
+        // Hint: make orderService.createOrder(...) throw an IllegalStateException, expect a 409 and a "detail"
+        fail("TODO");
+    }
 }

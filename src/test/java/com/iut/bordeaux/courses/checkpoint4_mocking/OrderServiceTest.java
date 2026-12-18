@@ -1,5 +1,6 @@
 package com.iut.bordeaux.courses.checkpoint4_mocking;
 
+// Some imports (assertThrows, never, any) are unused for now: you will need them below.
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.fail;
@@ -32,7 +33,7 @@ public class OrderServiceTest {
     // This is an example of a passing test using a mock
     @Test
     @Disabled("Next: remove this line when you reach this test")
-    void givenValidOrder_whenCreateOrder_ThenReturnsOrderCreated() {
+    void givenValidOrder_whenCreateOrder_thenReturnsOrderCreated() {
         // GIVEN
         String product = "Laptop";
         int quantity = 2;
@@ -49,7 +50,7 @@ public class OrderServiceTest {
     }
 
     // Each test below fails on purpose: replace fail(...) with a real test
-    // (adapt the production code if needed).
+    // (OrderService is already implemented: you only write the tests).
     // Work top to bottom: every test is @Disabled, remove the annotation one by one.
 
     @Test
