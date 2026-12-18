@@ -27,9 +27,14 @@ public class OrderController {
         return ResponseEntity.ok(order);
     }
 
-    @ExceptionHandler({ IllegalArgumentException.class, IllegalStateException.class })
-    public ProblemDetail handleInvalidOrder(RuntimeException e) {
+    @ExceptionHandler(IllegalArgumentException.class)
+    public ProblemDetail handleInvalidOrder(IllegalArgumentException e) {
         return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, e.getMessage());
+    }
+
+    @ExceptionHandler(IllegalStateException.class)
+    public ProblemDetail handleConflictingOrder(IllegalStateException e) {
+        return ProblemDetail.forStatusAndDetail(HttpStatus.CONFLICT, e.getMessage());
     }
 
     // List all orders
