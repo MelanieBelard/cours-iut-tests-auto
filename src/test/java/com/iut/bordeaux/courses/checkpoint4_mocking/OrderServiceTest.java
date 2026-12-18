@@ -10,6 +10,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import com.iut.bordeaux.courses.checkpoint4_mocking.domain.Order;
@@ -30,6 +31,7 @@ public class OrderServiceTest {
 
     // This is an example of a passing test using a mock
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenValidOrder_whenCreateOrder_ThenReturnsOrderCreated() {
         // GIVEN
         String product = "Laptop";
@@ -48,32 +50,38 @@ public class OrderServiceTest {
 
     // Each test below fails on purpose: replace fail(...) with a real test
     // (adapt the production code if needed).
+    // Work top to bottom: every test is @Disabled, remove the annotation one by one.
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenInvalidQuantity_whenCreateOrder_thenThrowsIllegalArgumentException() {
         // Hint: quantity = 0, use assertThrows, then verify(repository, never()).save(any(Order.class))
         fail("TODO");
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenAlreadyOrderedProduct_whenCreateOrder_thenThrowsIllegalStateException() {
         // Hint: stub repository.existsByProduct(...) to return true, then verify save(...) is never called
         fail("TODO");
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenNullQuantity_whenCreateOrder_thenThrowsIllegalArgumentException() {
         // Hint: use assertThrows with a null Integer quantity
         fail("TODO");
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenBlankProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
         // Hint: use assertThrows with a blank product (" ")
         fail("TODO");
     }
 
     @Test
+    @Disabled("Next: remove this line when you reach this test")
     void givenNullProduct_whenCreateOrder_thenThrowsIllegalArgumentException() {
         // Hint: use assertThrows with a null product
         fail("TODO");
