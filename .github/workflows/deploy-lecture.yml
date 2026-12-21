@@ -36,8 +36,11 @@ jobs:
       - name: Install dependencies
         run: nci
 
-      - name: Build
-        run: nr build --base /${{github.event.repository.name}}/
+      - name: Build English version
+        run: npx slidev build en.md --base /${{github.event.repository.name}}/en --out dist/en
+
+      - name: Build French version
+        run: npx slidev build fr.md --base /${{github.event.repository.name}}/fr --out dist/fr
 
       - name: Setup Pages
         uses: actions/configure-pages@v6

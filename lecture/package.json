@@ -3,8 +3,10 @@
   "version": "1.0.0-SNAPSHOT",
   "author": "Mélanie BÉLARD",
   "scripts": {
-    "start": "npx slidev",
-    "build": "npx slidev build",
+    "dev:en": "npx slidev en.md",
+    "build:en": "npx slidev build en.md --out dist/en",
+    "dev:fr": "npx slidev fr.md",
+    "build:fr": "npx slidev build fr.md --out dist/fr",
     "export": "npx playwright install && npx slidev export"
   },
   "dependencies": {
