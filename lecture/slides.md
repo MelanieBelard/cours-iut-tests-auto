@@ -7,7 +7,7 @@ presenter: true
 browserExporter: true
 download: true
 
-favicon: /images/chat-bleu.png
+favicon: images/chat-bleu.png
 
 transition: slide-left
 mdc: true
