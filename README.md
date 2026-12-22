@@ -189,3 +189,7 @@ By the end of this session, you should be able to:
 * Use mocks effectively
 
 * Understand the benefits of running automated tests in CI environment
+
+## 🙏 Credits
+
+This repository is a fork of [csilari/cours-iut-tests-auto](https://github.com/csilari/cours-iut-tests-auto). Many thanks to the original author for the lecture and its material.
