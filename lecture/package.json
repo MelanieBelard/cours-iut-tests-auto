@@ -8,7 +8,7 @@
     "export": "npx playwright install && npx slidev export"
   },
   "dependencies": {
-    "@slidev/cli": "^52.19.1",
+    "@slidev/cli": "^53.3.1",
     "@slidev/theme-default": "^0.25.0"
   },
   "devDependencies": {
