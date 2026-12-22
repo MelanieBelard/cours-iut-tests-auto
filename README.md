@@ -10,40 +10,40 @@ You have two options:
 
 ### Option 1 — Use GitHub Codespaces
 
-. Click **Code → Create Codespace**
-. Open terminal
-. Follow guidelines and TODOs
-. Run exercises at each checkpoint:
-+
-```bash
-./mvnw test
-```
+1. Click **Code → Create Codespace**
+2. Open terminal
+3. Follow guidelines and TODOs
+4. Run exercises at each checkpoint:
 
-*No installation required* — everything runs in the cloud.
+   ```bash
+   ./mvnw test
+   ```
 
-IMPORTANT: When you are finished, make sure to stop or delete your Codespace to avoid unnecessary usage and potential costs. You have up to 60h of free usage per month, this should be more than enough for our lecture !
+**No installation required** — everything runs in the cloud.
+
+> [!IMPORTANT]
+> When you are finished, make sure to stop or delete your Codespace to avoid unnecessary usage and potential costs. You have up to 60h of free usage per month, this should be more than enough for our lecture !
 
 To close it:
 
-. Go to *Code → Codespaces*
-
-. *Stop* or *delete* the active Codespace
+1. Go to **Code → Codespaces**
+2. **Stop** or **delete** the active Codespace
 
 ---
 
 ### Option 2 — Download and Run Locally
 
-. Click *Code → Download ZIP* or *Fork* the project then *Code → Clone*
-. Make sure you have:
-.. Java 21 installed
-.. No Maven installation required (the project includes `./mvnw` wrapper)
-. Run the tests:
-+
-```bash
-./mvnw test
-```
-+
-(Windows users may use `mvnw.cmd test` instead.)
+1. Click **Code → Download ZIP** or **Fork** the project then **Code → Clone**
+2. Make sure you have:
+   - Java 21 installed
+   - No Maven installation required (the project includes `./mvnw` wrapper)
+3. Run the tests:
+
+   ```bash
+   ./mvnw test
+   ```
+
+   (Windows users may use `mvnw.cmd test` instead.)
 
 ## 🏗️ Application Architecture
 
@@ -80,7 +80,7 @@ src/
 
 ### Architectural Style
 
-Starting from checkpoint4, the application follows a *Layered Architecture*.
+Starting from checkpoint4, the application follows a **Layered Architecture**.
 
 #### High-Level Layers
 
@@ -98,7 +98,7 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 * Returns HTTP responses
 
-*Annotations Used:*
+**Annotations Used:**
 
 * `@RestController`
 
@@ -118,7 +118,7 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 * Handles transactions
 
-*Annotations Used:*
+**Annotations Used:**
 
 * `@Service`
 
@@ -136,7 +136,7 @@ Starting from checkpoint4, the application follows a *Layered Architecture*.
 
 * Query definitions
 
-*Annotations Used:*
+**Annotations Used:**
 
 * `@Repository`
 
@@ -162,7 +162,7 @@ During this lecture, you will practice:
 
 - `lecture/unit-tests-course.pdf` — prebuilt PDF
 - `lecture/unit-tests-course.html` — prebuilt Revealjs HTML
-- `lecture/unit-tests-course.adoc` — editable AsciiDoc source (can be used to generate PDF/HTML with `./generate.sh`, *requires Docker* installed)
+- `lecture/unit-tests-course.adoc` — editable AsciiDoc source (can be used to generate PDF/HTML with `./generate.sh`, **requires Docker** installed)
 
 ## ⚙️ Technical Stack
 
